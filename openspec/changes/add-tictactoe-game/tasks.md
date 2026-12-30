@@ -64,5 +64,5 @@
 
 - [x] 8.1 Add end-to-end tests that go through the menu and finish a game against the AI on every board, covering every level at least once; verify they pass against the production build
 - [x] 8.2 Add end-to-end tests for a two-player game, restarting, and rotating a cube while the AI thinks; verify they pass against the production build
-- [ ] 8.3 Run every check from a fresh clone by following the README; verify that all pass
+- [x] 8.3 Run every check from a fresh clone by following the README; verify that all pass
 - [ ] 8.4 With the user's approval, merge to `main`; verify that the public site loads without missing files and a full game against the AI can be played there
