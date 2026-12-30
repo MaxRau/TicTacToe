@@ -1,0 +1,29 @@
+{
+  "name": "tictactoe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test --parallel --timeout 60000",
+    "build": "bun scripts/build.ts",
+    "serve": "bun scripts/serve.ts",
+    "e2e": "bun x --bun playwright test",
+    "measure": "bun scripts/measure.ts",
+    "book:generate": "bun scripts/book/generate.ts",
+    "book:verify": "bun scripts/book/verify.ts",
+    "e2e:install": "bun x --bun playwright install chromium"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@happy-dom/global-registrator": "21.0.4",
+    "@playwright/test": "1.66.1",
+    "@types/bun": "1.5.0",
+    "@types/three": "0.188.0",
+    "typescript": "7.1.2"
+  }
+}
